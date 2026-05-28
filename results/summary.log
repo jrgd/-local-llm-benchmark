@@ -1,0 +1,156 @@
+========================================
+MODEL: qwen2.5-coder:32b-instruct-q4_K_M
+START: Fri Mar 27 01:00:24 PM EDT 2026
+VRAM before load:
+539 MiB, 23588 MiB
+========================================
+END: Fri Mar 27 01:04:35 PM EDT 2026
+  → Unloading qwen2.5-coder:32b-instruct-q4_K_M...
+  → VRAM after unload:
+359 MiB, 23768 MiB
+
+========================================
+MODEL: qwen2.5-coder:32b-instruct-q6_K
+START: Fri Mar 27 01:04:41 PM EDT 2026
+VRAM before load:
+359 MiB, 23768 MiB
+========================================
+END: Fri Mar 27 01:12:10 PM EDT 2026
+  → Unloading qwen2.5-coder:32b-instruct-q6_K...
+  → VRAM after unload:
+396 MiB, 23732 MiB
+
+========================================
+MODEL: qwen2.5-coder:32b-instruct-q8_0
+START: Fri Mar 27 01:12:16 PM EDT 2026
+VRAM before load:
+396 MiB, 23732 MiB
+========================================
+END: Fri Mar 27 01:33:22 PM EDT 2026
+  → Unloading qwen2.5-coder:32b-instruct-q8_0...
+  → VRAM after unload:
+497 MiB, 23630 MiB
+
+========================================
+MODEL: devstral-small-2:24b-instruct-2512-q4_K_M
+START: Fri Mar 27 01:33:28 PM EDT 2026
+VRAM before load:
+497 MiB, 23630 MiB
+========================================
+END: Fri Mar 27 01:34:02 PM EDT 2026
+  → Unloading devstral-small-2:24b-instruct-2512-q4_K_M...
+  → VRAM after unload:
+504 MiB, 23623 MiB
+
+========================================
+MODEL: devstral-small-2:24b-instruct-2512-q8_0
+START: Fri Mar 27 01:34:07 PM EDT 2026
+VRAM before load:
+504 MiB, 23623 MiB
+========================================
+END: Fri Mar 27 01:38:17 PM EDT 2026
+  → Unloading devstral-small-2:24b-instruct-2512-q8_0...
+  → VRAM after unload:
+369 MiB, 23758 MiB
+
+========================================
+MODEL: devstral-2:123b-instruct-2512-q4_K_M
+START: Fri Mar 27 01:38:22 PM EDT 2026
+VRAM before load:
+369 MiB, 23758 MiB
+========================================
+END: Fri Mar 27 02:29:19 PM EDT 2026
+  → Unloading devstral-2:123b-instruct-2512-q4_K_M...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+MODEL: gemma3:27b-it-qat
+START: Fri Mar 27 02:29:29 PM EDT 2026
+VRAM before load:
+330 MiB, 23797 MiB
+========================================
+END: Fri Mar 27 02:30:25 PM EDT 2026
+  → Unloading gemma3:27b-it-qat...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+MODEL: gpt-oss:20b
+START: Fri Mar 27 02:30:30 PM EDT 2026
+VRAM before load:
+330 MiB, 23797 MiB
+========================================
+END: Fri Mar 27 02:30:57 PM EDT 2026
+  → Unloading gpt-oss:20b...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+MODEL: gpt-oss:120b
+START: Fri Mar 27 02:31:02 PM EDT 2026
+VRAM before load:
+330 MiB, 23797 MiB
+========================================
+END: Fri Mar 27 02:42:15 PM EDT 2026
+  → Unloading gpt-oss:120b...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+MODEL: glm-4.7-flash:q4_K_M
+START: Fri Mar 27 02:42:22 PM EDT 2026
+VRAM before load:
+330 MiB, 23797 MiB
+========================================
+END: Fri Mar 27 02:43:00 PM EDT 2026
+  → Unloading glm-4.7-flash:q4_K_M...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+MODEL: nemotron-3-nano:30b
+START: Fri Mar 27 02:43:05 PM EDT 2026
+VRAM before load:
+330 MiB, 23797 MiB
+========================================
+END: Fri Mar 27 02:45:19 PM EDT 2026
+  → Unloading nemotron-3-nano:30b...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+MODEL: mistral-small:24b
+START: Fri Mar 27 02:45:24 PM EDT 2026
+VRAM before load:
+330 MiB, 23797 MiB
+========================================
+END: Fri Mar 27 02:45:50 PM EDT 2026
+  → Unloading mistral-small:24b...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+MODEL: qwen3:32b
+START: Fri Mar 27 02:45:55 PM EDT 2026
+VRAM before load:
+330 MiB, 23797 MiB
+========================================
+END: Fri Mar 27 02:51:07 PM EDT 2026
+  → Unloading qwen3:32b...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+MODEL: qwen3-coder:30b
+START: Fri Mar 27 02:51:12 PM EDT 2026
+VRAM before load:
+330 MiB, 23797 MiB
+========================================
+END: Fri Mar 27 02:51:36 PM EDT 2026
+  → Unloading qwen3-coder:30b...
+  → VRAM after unload:
+330 MiB, 23797 MiB
+
+========================================
+All done: Fri Mar 27 02:51:41 PM EDT 2026
